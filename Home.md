@@ -17,8 +17,8 @@ High-level flow: Gutenberg Blocks → React Hooks → REST API → Table Handler
 - Services: `Recipe_Service` orchestrates multi-table operations
 
 ## Links
-- [Tables](Tables.md)
-- [Blocks](Blocks.md)
-- [REST API](REST_API.md)
+- [Tables](https://github.com/macrosbysara/meal-plannr/wiki/Blocks)
+- [Blocks](https://github.com/macrosbysara/meal-plannr/wiki/Blocks)
+- [REST API](https://github.com/macrosbysara/meal-plannr/wiki/REST_API)
 - [Hooks](Hooks.md)
 - [Architecture](Architecture.md)
