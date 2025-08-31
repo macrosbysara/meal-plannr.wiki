@@ -1,9 +1,7 @@
-# Meal Plannr Gutenberg Blocks
-
 ## Block Hierarchy
 recipe-block
-└─ ingredient-block (multiple)
-└─ recipe-meta-block (macros)
+- ingredient-block (multiple)
+- recipe-meta-block (macros)
 
 ## 1. Recipe Block (`meal-plannr/recipe-block`)
 - Top-level container for a recipe.
