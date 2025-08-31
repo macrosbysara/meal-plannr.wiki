@@ -19,6 +19,6 @@ High-level flow: Gutenberg Blocks → React Hooks → REST API → Table Handler
 ## Links
 - [Tables](https://github.com/macrosbysara/meal-plannr/wiki/Blocks)
 - [Blocks](https://github.com/macrosbysara/meal-plannr/wiki/Gutenberg-Blocks)
-- [REST API](https://github.com/macrosbysara/meal-plannr/wiki/REST_API)
+- [REST API](https://github.com/macrosbysara/meal-plannr/wiki/REST-API)
 - [Hooks](Hooks.md)
 - [Architecture](Architecture.md)
