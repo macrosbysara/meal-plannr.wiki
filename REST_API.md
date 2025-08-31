@@ -12,6 +12,7 @@
 - **Method:** `POST`
 - **Permission:** `edit_posts`
 - **Payload:**
+
 ```json
 {
   "recipe_id": 123,
@@ -31,7 +32,9 @@
       "unit_weight": "grams"
     }
   ]
-}```
+}
+```
+
 - Response
 ```json
 {
