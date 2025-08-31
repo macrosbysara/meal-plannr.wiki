@@ -47,10 +47,11 @@
 ## Macros Endpoints
 
 ### Add / Update Macros
-	•	URL: /recipes/{id}/macros
-	•	Method: POST
-	•	Permission: edit_posts
-	•	Payload:
+- URL: /recipes/{id}/macros
+- Method: POST
+- Permission: edit_posts
+- Payload:
+
 ```json
 {
   "protein": 30,
@@ -58,7 +59,9 @@
   "fat": 10
 }
 ```
+
 • Response:
+
 ```json
 {
   "id": 123,
@@ -69,10 +72,10 @@
 ```
 
 ### Delete Macros
-	•	URL: /recipes/{id}/macros
-	•	Method: DELETE
-	•	Permission: edit_posts
-	•	Response:
+- URL: /recipes/{id}/macros
+- Method: DELETE
+- Permission: edit_posts
+- Response:
 ```json
 {
   "recipe_id": 123,
@@ -83,6 +86,6 @@
 ---
 
 ## Notes
-	•	Endpoints are secured via current_user_can('edit_posts').
-	•	Batch syncing ensures the database matches the latest block state.
-	•	Future endpoints may include recipe_usage for per-user/household metrics.
+- Endpoints are secured via current_user_can('edit_posts').
+- Batch syncing ensures the database matches the latest block state.
+- Future endpoints may include recipe_usage for per-user/household metrics.
